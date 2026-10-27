@@ -72,7 +72,8 @@ My research interests are machine learning and data mining for the applications 
 ### PC Member
 - DASFAA 2025
 - AAAI 2026, 2027
-- IJCAI 2026
+- IJCAI 2026, 2027
+- WWW 2027
 
 ## Awards
 
