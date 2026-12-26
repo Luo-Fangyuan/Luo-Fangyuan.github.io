@@ -27,7 +27,7 @@ My research interests are machine learning and data mining for the applications 
 
 # Publications
 
-- **[ACM Computing Surveys]** **Fangyuan Luo**, Yankai Chen, Jun Wu, Tong Li, Philip S. Yu, Xue Liu. <u>Learning to Hash for Recommendation: A Survey.</u> 2026. <font color=Red>(SCI Q1)</font> 
+- **[ACM Computing Surveys]** **Fangyuan Luo**, Yankai Chen, Jun Wu, Tong Li, Philip S. Yu, Xue Liu. <u>Learning to Hash for Recommendation: A Survey.</u> 2027. <font color=Red>(Accept, SCI Q1)</font> 
 
 - **[PR2025]** **Fangyuan Luo**, Yankai Chen, Jun Wu, Yidong Li. <u>Rank Gap Sensitive Deep AUC Maximization for CTR Prediction.</u> 2025. <font color=Red>(SCI Q1, CCF-B Journal)</font> [[paper]]() [[codes]]() [[slides]]() [[poster]]()
 
